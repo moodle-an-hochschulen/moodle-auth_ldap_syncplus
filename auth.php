@@ -690,7 +690,7 @@ class auth_plugin_ldap_syncplus extends auth_plugin_ldap {
         // Clean username parameter to make sure that its an email address.
         $email = clean_param($frm->username, PARAM_EMAIL);
 
-        // If we don't have an email adress, there's nothing to do, call parent hook and return.
+        // If we don't have an email address, there's nothing to do, call parent hook and return.
         if ($email == '' || strpos($email, '@') == false) {
             parent::loginpage_hook(); // Call parent function to retain its functionality.
             return;
