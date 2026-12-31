@@ -4,6 +4,10 @@ moodle-auth_ldap_syncplus
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v4.5-r8
 
 * 2026-10-28 - Bugfix: The upgrade step at version 2021072003 (adopted from MDL-69492 in auth_ldap) wrote the normalized memberattribute_isdn setting of this plugin to the auth_ldap component instead of auth_ldap_syncplus. The faulty upgrade step was corrected and a new upgrade step normalizes this plugin's setting again.
