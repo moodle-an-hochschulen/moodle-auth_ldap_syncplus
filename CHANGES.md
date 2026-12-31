@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
 * 2026-11-18 - Upstream changes: Remove the obsolete PHP 4-style constructor auth_plugin_ldap_syncplus(), following auth_ldap in Moodle 5.2 core (MDL-82284).
 
 ### v5.2-r2
